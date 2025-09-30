@@ -1,0 +1,2343 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار تفاعلي</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; direction: rtl; margin: 20px; }
+        .question { border: 1px solid #aaa; padding: 15px; margin-bottom: 20px; border-radius: 6px; }
+        .result { font-weight: bold; margin-top: 10px; }
+        .correct { color: green; display: none; }
+        .wrong { color: red; display: none; }
+    </style>
+    <script>
+        function checkAnswer(qNum, correctAnswer) {
+            var options = document.getElementsByName("q" + qNum);
+            var selected = "";
+            for (var i = 0; i < options.length; i++) {
+                if (options[i].checked) {
+                    selected = options[i].value;
+                }
+            }
+            if (selected === correctAnswer) {
+                document.getElementById("correct" + qNum).style.display = "block";
+                document.getElementById("wrong" + qNum).style.display = "none";
+            } else if (selected !== "") {
+                document.getElementById("wrong" + qNum).style.display = "block";
+                document.getElementById("correct" + qNum).style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+
+<h2>📘 اختبار تفاعلي</h2>
+
+    <div class="question">
+        <p><b>س1:</b> أهمية تسريح العقيدة في النفوس:</p>
+    
+        <label><input type="radio" name="q1" value="A"> A- تركز المرحلة المكية عليها</label><br>
+        
+        <label><input type="radio" name="q1" value="B"> B- مسائل العقيدة لا تثبت بأحاديث الآحاد</label><br>
+        
+        <label><input type="radio" name="q1" value="C"> C- علم العقيدة لا يحتاج لثبات بأحاديث الآحاد</label><br>
+        
+        <label><input type="radio" name="q1" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(1, 'أ')">تحقق</button>
+        <p id="correct1" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong1" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س2:</b> أي مما يلي ليس من كتب العقيدة؟</p>
+    
+        <label><input type="radio" name="q2" value="A"> A- الطهارة</label><br>
+        
+        <label><input type="radio" name="q2" value="B"> B- الروح</label><br>
+        
+        <label><input type="radio" name="q2" value="C"> C- الفقه الأكبر</label><br>
+        
+        <label><input type="radio" name="q2" value="D"> D- أصول الفقه</label><br>
+        
+        <button onclick="checkAnswer(2, 'د')">تحقق</button>
+        <p id="correct2" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong2" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س3:</b> أين ظهرت أول محاولة لتوحيد الله؟</p>
+    
+        <label><input type="radio" name="q3" value="A"> A- قوّم نوح</label><br>
+        
+        <label><input type="radio" name="q3" value="B"> B- قوم عاد</label><br>
+        
+        <label><input type="radio" name="q3" value="C"> C- قوم إبراهيم</label><br>
+        
+        <label><input type="radio" name="q3" value="D"> D- قوم موسى</label><br>
+        
+        <button onclick="checkAnswer(3, 'ب')">تحقق</button>
+        <p id="correct3" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong3" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س4:</b> عقيدة السلف في دخول الأعمال في مسمى الإيمان:</p>
+    
+        <label><input type="radio" name="q4" value="A"> A- تشمل جميع الأعمال الظاهرة والباطنة</label><br>
+        
+        <label><input type="radio" name="q4" value="B"> B- تشمل الأعمال الباطنة دون الأعمال الظاهرة</label><br>
+        
+        <label><input type="radio" name="q4" value="C"> C- تقتصر على الأعمال الظاهرة فقط</label><br>
+        
+        <label><input type="radio" name="q4" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(4, 'أ')">تحقق</button>
+        <p id="correct4" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong4" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س5:</b> من أركان عقيدة الإسلام الظاهرة:</p>
+    
+        <label><input type="radio" name="q5" value="A"> A- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q5" value="B"> B- الإيمان باليوم الآخر</label><br>
+        
+        <label><input type="radio" name="q5" value="C"> C- الحج</label><br>
+        
+        <label><input type="radio" name="q5" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(5, 'ج')">تحقق</button>
+        <p id="correct5" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong5" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س6:</b> من أركان عقيدة التوحيد:</p>
+    
+        <label><input type="radio" name="q6" value="A"> A- التوحيد الروحية</label><br>
+        
+        <label><input type="radio" name="q6" value="B"> B- توحيد الربوبية</label><br>
+        
+        <label><input type="radio" name="q6" value="C"> C- توحيد الألوهية</label><br>
+        
+        <label><input type="radio" name="q6" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(6, 'ب')">تحقق</button>
+        <p id="correct6" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong6" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س7:</b> من هم أصحابه الذين بايعوا تحت الشجرة؟</p>
+    
+        <label><input type="radio" name="q7" value="A"> A- عبد الله بن عباس</label><br>
+        
+        <label><input type="radio" name="q7" value="B"> B- عبد الله بن عمر</label><br>
+        
+        <label><input type="radio" name="q7" value="C"> C- عبد الله بن أبي</label><br>
+        
+        <label><input type="radio" name="q7" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(7, 'أ')">تحقق</button>
+        <p id="correct7" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong7" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س8:</b> من عقيدة الفرقة الناجية: أهل السنة والجماعة أن الإيمان:</p>
+    
+        <label><input type="radio" name="q8" value="A"> A- يزيد بالطاعة</label><br>
+        
+        <label><input type="radio" name="q8" value="B"> B- ينقص بالمعصية</label><br>
+        
+        <label><input type="radio" name="q8" value="C"> C- يزيد وينقص</label><br>
+        
+        <label><input type="radio" name="q8" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(8, 'ج')">تحقق</button>
+        <p id="correct8" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong8" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س9:</b> الكتاب الذي أنزل على داود هو:</p>
+    
+        <label><input type="radio" name="q9" value="A"> A- التوراة</label><br>
+        
+        <label><input type="radio" name="q9" value="B"> B- الإنجيل</label><br>
+        
+        <label><input type="radio" name="q9" value="C"> C- الزبور</label><br>
+        
+        <label><input type="radio" name="q9" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(9, 'ج')">تحقق</button>
+        <p id="correct9" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong9" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س10:</b> أول ما يقضى الله فيه يوم القيامة وأول ما يحاسب عليه العبد:</p>
+    
+        <label><input type="radio" name="q10" value="A"> A- الصوم</label><br>
+        
+        <label><input type="radio" name="q10" value="B"> B- ال صلاة</label><br>
+        
+        <label><input type="radio" name="q10" value="C"> C- الزكاة</label><br>
+        
+        <label><input type="radio" name="q10" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(10, 'ب')">تحقق</button>
+        <p id="correct10" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong10" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س11:</b> مراحل القدر على الترتيب:</p>
+    
+        <label><input type="radio" name="q11" value="A"> A- العلم - الكتابة - المشيئة - الخلق</label><br>
+        
+        <label><input type="radio" name="q11" value="B"> B- العلم - المشيئة - الكتابة - الخلق</label><br>
+        
+        <label><input type="radio" name="q11" value="C"> C- العلم - الكتابة - الخلق - المشيئة</label><br>
+        
+        <label><input type="radio" name="q11" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(11, 'ب')">تحقق</button>
+        <p id="correct11" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong11" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س12:</b> الملك الموكل بالنفخ في الصور هو:</p>
+    
+        <label><input type="radio" name="q12" value="A"> A- إسرافيل</label><br>
+        
+        <label><input type="radio" name="q12" value="B"> B- مالك</label><br>
+        
+        <label><input type="radio" name="q12" value="C"> C- رضوان</label><br>
+        
+        <label><input type="radio" name="q12" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(12, 'أ')">تحقق</button>
+        <p id="correct12" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong12" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س13:</b> المصطلح الذي أطلقه السلف الصالح على المخالفين لمنهجهم في العقيدة:</p>
+    
+        <label><input type="radio" name="q13" value="A"> A- مبتدع</label><br>
+        
+        <label><input type="radio" name="q13" value="B"> B- كافر</label><br>
+        
+        <label><input type="radio" name="q13" value="C"> C- غالي</label><br>
+        
+        <label><input type="radio" name="q13" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(13, 'ب')">تحقق</button>
+        <p id="correct13" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong13" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س14:</b> أحكام لغوية صحيحة لقول الله تعالى: (إن الله يغفر الذنوب جميعًا):</p>
+    
+        <label><input type="radio" name="q14" value="A"> A- الخطاب موجه لكل الناس</label><br>
+        
+        <label><input type="radio" name="q14" value="B"> B- الخطاب موجه للكافرين</label><br>
+        
+        <label><input type="radio" name="q14" value="C"> C- الخطاب موجه للمؤمنين</label><br>
+        
+        <label><input type="radio" name="q14" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(14, 'أ')">تحقق</button>
+        <p id="correct14" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong14" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س15:</b> منهج السلف في النفي والإثبات في صفات الله:</p>
+    
+        <label><input type="radio" name="q15" value="A"> A- الإجمال في الإثبات والتفصيل في النفي</label><br>
+        
+        <label><input type="radio" name="q15" value="B"> B- التفصيل في الإثبات والتفصيل في النفي</label><br>
+        
+        <label><input type="radio" name="q15" value="C"> C- التفصيل في الإثبات والإجمال في النفي</label><br>
+        
+        <label><input type="radio" name="q15" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(15, 'ج')">تحقق</button>
+        <p id="correct15" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong15" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س16:</b> الدعوة التي أرسل بها الأنبياء إلى الناس هي:</p>
+    
+        <label><input type="radio" name="q16" value="A"> A- العبادة والطاعة</label><br>
+        
+        <label><input type="radio" name="q16" value="B"> B- الإيمان والتوحيد</label><br>
+        
+        <label><input type="radio" name="q16" value="C"> C- العبادة والإيمان</label><br>
+        
+        <label><input type="radio" name="q16" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(16, 'ب')">تحقق</button>
+        <p id="correct16" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong16" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س17:</b> حكم الاستواء بالدليل الشرعي:</p>
+    
+        <label><input type="radio" name="q17" value="A"> A- الاستواء على العرش</label><br>
+        
+        <label><input type="radio" name="q17" value="B"> B- الاستواء على الأرض</label><br>
+        
+        <label><input type="radio" name="q17" value="C"> C- الاستواء بالآخرة</label><br>
+        
+        <label><input type="radio" name="q17" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(17, 'أ')">تحقق</button>
+        <p id="correct17" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong17" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س18:</b> المعنى الصحيح لشهادة أن لا إله إلا الله:</p>
+    
+        <label><input type="radio" name="q18" value="A"> A- لا معبود بحق إلا الله</label><br>
+        
+        <label><input type="radio" name="q18" value="B"> B- لا معبود سواه</label><br>
+        
+        <label><input type="radio" name="q18" value="C"> C- لا إله إلا الله وحده</label><br>
+        
+        <label><input type="radio" name="q18" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(18, 'أ')">تحقق</button>
+        <p id="correct18" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong18" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س19:</b> التفسير الذي يتوقف المفسر عنه في المعارف:</p>
+    
+        <label><input type="radio" name="q19" value="A"> A- التفسير بالرأي</label><br>
+        
+        <label><input type="radio" name="q19" value="B"> B- التفسير بالمأثور</label><br>
+        
+        <label><input type="radio" name="q19" value="C"> C- التفسير اللغوي</label><br>
+        
+        <label><input type="radio" name="q19" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(19, 'ب')">تحقق</button>
+        <p id="correct19" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong19" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س20:</b> الطريق الذي سلكه الأنبياء في نقل الدعوة:</p>
+    
+        <label><input type="radio" name="q20" value="A"> A- الدعوة بالحكمة والموعظة الحسنة</label><br>
+        
+        <label><input type="radio" name="q20" value="B"> B- الدعوة بالقوة</label><br>
+        
+        <label><input type="radio" name="q20" value="C"> C- الدعوة بالتكفير</label><br>
+        
+        <label><input type="radio" name="q20" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(20, 'أ')">تحقق</button>
+        <p id="correct20" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong20" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س21:</b> أي مما يسبق من شروط كلمة التوحيد؟</p>
+    
+        <label><input type="radio" name="q21" value="A"> A- الإيمان بالله</label><br>
+        
+        <label><input type="radio" name="q21" value="B"> B- الذكر</label><br>
+        
+        <label><input type="radio" name="q21" value="C"> C- الإقرار</label><br>
+        
+        <label><input type="radio" name="q21" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(21, 'أ')">تحقق</button>
+        <p id="correct21" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong21" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س22:</b> المصلح في الأمة الإسلامية وهو مصدر كلمة الإسلام:</p>
+    
+        <label><input type="radio" name="q22" value="A"> A- الصحابة</label><br>
+        
+        <label><input type="radio" name="q22" value="B"> B- الكتب السماوية</label><br>
+        
+        <label><input type="radio" name="q22" value="C"> C- الأنبياء</label><br>
+        
+        <label><input type="radio" name="q22" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(22, 'أ')">تحقق</button>
+        <p id="correct22" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong22" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س23:</b> من أركان الإيمان الظاهرة:</p>
+    
+        <label><input type="radio" name="q23" value="A"> A- الإيمان بالله</label><br>
+        
+        <label><input type="radio" name="q23" value="B"> B- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q23" value="C"> C- الإيمان بالقضاء</label><br>
+        
+        <label><input type="radio" name="q23" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(23, 'ب')">تحقق</button>
+        <p id="correct23" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong23" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س24:</b> رؤية الله على الحقيقة في الآخرة:</p>
+    
+        <label><input type="radio" name="q24" value="A"> A- كفر</label><br>
+        
+        <label><input type="radio" name="q24" value="B"> B- زيادة في الجنة</label><br>
+        
+        <label><input type="radio" name="q24" value="C"> C- جزء من سعادة الجنة</label><br>
+        
+        <label><input type="radio" name="q24" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(24, 'ج')">تحقق</button>
+        <p id="correct24" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong24" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س25:</b> المرجعية في أعمال الدين لأهل السنة والجماعة:</p>
+    
+        <label><input type="radio" name="q25" value="A"> A- الصحابة</label><br>
+        
+        <label><input type="radio" name="q25" value="B"> B- الطائفة المفوضة</label><br>
+        
+        <label><input type="radio" name="q25" value="C"> C- الفقراء</label><br>
+        
+        <label><input type="radio" name="q25" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(25, 'ب')">تحقق</button>
+        <p id="correct25" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong25" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س26:</b> المفهوم الصحيح للقرآن الكريم:</p>
+    
+        <label><input type="radio" name="q26" value="A"> A- هو الكتاب الذي ينزل على الأنبياء</label><br>
+        
+        <label><input type="radio" name="q26" value="B"> B- هو كتاب موجه للناس</label><br>
+        
+        <label><input type="radio" name="q26" value="C"> C- هو كتاب لا يأتيه الباطل من بين يديه</label><br>
+        
+        <label><input type="radio" name="q26" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(26, 'ج')">تحقق</button>
+        <p id="correct26" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong26" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س27:</b> المصطلح الذي أطلقه السلف على الذين جحدوا سنة النبي:</p>
+    
+        <label><input type="radio" name="q27" value="A"> A- الجبريين</label><br>
+        
+        <label><input type="radio" name="q27" value="B"> B- المعتزلة</label><br>
+        
+        <label><input type="radio" name="q27" value="C"> C- الخوارج</label><br>
+        
+        <label><input type="radio" name="q27" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(27, 'ج')">تحقق</button>
+        <p id="correct27" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong27" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س28:</b> ما السبب في ظهور الفرق المبتدعة في الأمة؟</p>
+    
+        <label><input type="radio" name="q28" value="A"> A- الاجتهاد الخاطئ</label><br>
+        
+        <label><input type="radio" name="q28" value="B"> B- التفسيرات الخاطئة</label><br>
+        
+        <label><input type="radio" name="q28" value="C"> C- إهمال العلم</label><br>
+        
+        <label><input type="radio" name="q28" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(28, 'ب')">تحقق</button>
+        <p id="correct28" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong28" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س29:</b> هل الكفر في هذه الأمة يغفر الله؟</p>
+    
+        <label><input type="radio" name="q29" value="A"> A- نعم إذا تابوا</label><br>
+        
+        <label><input type="radio" name="q29" value="B"> B- لا لا يغفر</label><br>
+        
+        <label><input type="radio" name="q29" value="C"> C- في حالة الجحود</label><br>
+        
+        <label><input type="radio" name="q29" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(29, 'أ')">تحقق</button>
+        <p id="correct29" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong29" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س30:</b> من صفات الفرقة الناجية:</p>
+    
+        <label><input type="radio" name="q30" value="A"> A- إتباع سنة النبي</label><br>
+        
+        <label><input type="radio" name="q30" value="B"> B- إتباع الآراء الفقهية</label><br>
+        
+        <label><input type="radio" name="q30" value="C"> C- إتباع السياسة</label><br>
+        
+        <label><input type="radio" name="q30" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(30, 'أ')">تحقق</button>
+        <p id="correct30" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong30" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س31:</b> المخالفة الوحيدة التي تميز بها السلف عن الخلف:</p>
+    
+        <label><input type="radio" name="q31" value="A"> A- عدم إيمانهم بالقدر</label><br>
+        
+        <label><input type="radio" name="q31" value="B"> B- إيمانهم بتوحيد الألوهية</label><br>
+        
+        <label><input type="radio" name="q31" value="C"> C- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q31" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(31, 'ب')">تحقق</button>
+        <p id="correct31" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong31" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س32:</b> متى يتم تنقية الإيمان في حيات المسلم؟</p>
+    
+        <label><input type="radio" name="q32" value="A"> A- من يوم البداية</label><br>
+        
+        <label><input type="radio" name="q32" value="B"> B- من يوم القيامة</label><br>
+        
+        <label><input type="radio" name="q32" value="C"> C- من يوم الولادة</label><br>
+        
+        <label><input type="radio" name="q32" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(32, 'أ')">تحقق</button>
+        <p id="correct32" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong32" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س33:</b> من الأساليب في الدعوة:</p>
+    
+        <label><input type="radio" name="q33" value="A"> A- الحكمة والموعظة الحسنة</label><br>
+        
+        <label><input type="radio" name="q33" value="B"> B- القوة والعنف</label><br>
+        
+        <label><input type="radio" name="q33" value="C"> C- الإجبار على الدين</label><br>
+        
+        <label><input type="radio" name="q33" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(33, 'أ')">تحقق</button>
+        <p id="correct33" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong33" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س34:</b> ما هو حكم الإيمان بالقدر؟</p>
+    
+        <label><input type="radio" name="q34" value="A"> A- شرط من شروط الإيمان</label><br>
+        
+        <label><input type="radio" name="q34" value="B"> B- مسألة خلافية</label><br>
+        
+        <label><input type="radio" name="q34" value="C"> C- ليس له علاقة بالدين</label><br>
+        
+        <label><input type="radio" name="q34" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(34, 'أ')">تحقق</button>
+        <p id="correct34" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong34" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س35:</b> ما يجب أن يعلمه المسلم عن العبودية:</p>
+    
+        <label><input type="radio" name="q35" value="A"> A- أنها تؤدي إلى الجنة</label><br>
+        
+        <label><input type="radio" name="q35" value="B"> B- أنها تساوي التفوق</label><br>
+        
+        <label><input type="radio" name="q35" value="C"> C- أنها لا تقتصر على الصلاة</label><br>
+        
+        <label><input type="radio" name="q35" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(35, 'ج')">تحقق</button>
+        <p id="correct35" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong35" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س36:</b> نظام الوحدة في الإسلام:</p>
+    
+        <label><input type="radio" name="q36" value="A"> A- التكامل بين جميع المسلمين</label><br>
+        
+        <label><input type="radio" name="q36" value="B"> B- التعاون بين البلدان الإسلامية</label><br>
+        
+        <label><input type="radio" name="q36" value="C"> C- الوحدة بين الأديان السماوية</label><br>
+        
+        <label><input type="radio" name="q36" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(36, 'أ')">تحقق</button>
+        <p id="correct36" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong36" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س37:</b> الحكمة من الاعتقاد في الغيبيات:</p>
+    
+        <label><input type="radio" name="q37" value="A"> A- الاعتماد على الإيمان</label><br>
+        
+        <label><input type="radio" name="q37" value="B"> B- التحلي بالصبر في الاختبار</label><br>
+        
+        <label><input type="radio" name="q37" value="C"> C- الحفاظ على الإيمان بالعقيدة</label><br>
+        
+        <label><input type="radio" name="q37" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(37, 'ب')">تحقق</button>
+        <p id="correct37" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong37" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س38:</b> متى يقال للإنسان أنه كافر؟</p>
+    
+        <label><input type="radio" name="q38" value="A"> A- عندما يرفض فكرة التوحيد</label><br>
+        
+        <label><input type="radio" name="q38" value="B"> B- عندما يرفض إيمان الشهادتين</label><br>
+        
+        <label><input type="radio" name="q38" value="C"> C- عندما يرفض الإسلام</label><br>
+        
+        <label><input type="radio" name="q38" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(38, 'ج')">تحقق</button>
+        <p id="correct38" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong38" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س39:</b> معنى الصلاة في الإسلام:</p>
+    
+        <label><input type="radio" name="q39" value="A"> A- تقرب إلى الله</label><br>
+        
+        <label><input type="radio" name="q39" value="B"> B- طاعة للمعلم</label><br>
+        
+        <label><input type="radio" name="q39" value="C"> C- عبادة مع الناس</label><br>
+        
+        <label><input type="radio" name="q39" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(39, 'أ')">تحقق</button>
+        <p id="correct39" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong39" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س40:</b> أصل كلمة التوحيد:</p>
+    
+        <label><input type="radio" name="q40" value="A"> A- إفراد الله بالعبادة</label><br>
+        
+        <label><input type="radio" name="q40" value="B"> B- فعل الخير للآخرين</label><br>
+        
+        <label><input type="radio" name="q40" value="C"> C- إعطاء كل الحقوق للمحتاج</label><br>
+        
+        <label><input type="radio" name="q40" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(40, 'أ')">تحقق</button>
+        <p id="correct40" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong40" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س41:</b> ما هو موقف أهل السنة من الصحابة؟</p>
+    
+        <label><input type="radio" name="q41" value="A"> A- التقدير والاحترام</label><br>
+        
+        <label><input type="radio" name="q41" value="B"> B- التكفير</label><br>
+        
+        <label><input type="radio" name="q41" value="C"> C- الاختلاف</label><br>
+        
+        <label><input type="radio" name="q41" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(41, 'أ')">تحقق</button>
+        <p id="correct41" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong41" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س42:</b> ما هي عقيدة الفرقة المنهجية؟</p>
+    
+        <label><input type="radio" name="q42" value="A"> A- الدعوة لتحقيق العدل</label><br>
+        
+        <label><input type="radio" name="q42" value="B"> B- الإيمان بالله دون ملحدين</label><br>
+        
+        <label><input type="radio" name="q42" value="C"> C- النص على كلمة التوحيد</label><br>
+        
+        <label><input type="radio" name="q42" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(42, 'ب')">تحقق</button>
+        <p id="correct42" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong42" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س43:</b> حكم محاكمة المخالفين في الدين:</p>
+    
+        <label><input type="radio" name="q43" value="A"> A- فرض في بعض الحالات</label><br>
+        
+        <label><input type="radio" name="q43" value="B"> B- من الأمور الغير واردة</label><br>
+        
+        <label><input type="radio" name="q43" value="C"> C- مكروه</label><br>
+        
+        <label><input type="radio" name="q43" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(43, 'أ')">تحقق</button>
+        <p id="correct43" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong43" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س44:</b> من هو المقتنع بكلمة التوحيد؟</p>
+    
+        <label><input type="radio" name="q44" value="A"> A- الشخص الذي يؤمن بعقيدته فقط</label><br>
+        
+        <label><input type="radio" name="q44" value="B"> B- الشخص الذي يرفض العبادات الأخرى</label><br>
+        
+        <label><input type="radio" name="q44" value="C"> C- الشخص الذي يتبع سنة الرسول</label><br>
+        
+        <label><input type="radio" name="q44" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(44, 'ج')">تحقق</button>
+        <p id="correct44" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong44" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س45:</b> أسباب ظهور البدع والاختلافات:</p>
+    
+        <label><input type="radio" name="q45" value="A"> A- اتباع الكتاب والسنة</label><br>
+        
+        <label><input type="radio" name="q45" value="B"> B- العوامل السياسية</label><br>
+        
+        <label><input type="radio" name="q45" value="C"> C- إغفال الشريعة الإسلامية</label><br>
+        
+        <label><input type="radio" name="q45" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(45, 'ج')">تحقق</button>
+        <p id="correct45" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong45" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س46:</b> من عقيدة أهل السنة والجماعة:</p>
+    
+        <label><input type="radio" name="q46" value="A"> A- الاعتقاد بأصول الدين بلا خلاف</label><br>
+        
+        <label><input type="radio" name="q46" value="B"> B- الدعوة للفكر الحر</label><br>
+        
+        <label><input type="radio" name="q46" value="C"> C- الاعتراف بكل الفرق</label><br>
+        
+        <label><input type="radio" name="q46" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(46, 'أ')">تحقق</button>
+        <p id="correct46" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong46" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س47:</b> ما سبب إيمان المسلم في العقيدة؟</p>
+    
+        <label><input type="radio" name="q47" value="A"> A- الصدق والإخلاص لله</label><br>
+        
+        <label><input type="radio" name="q47" value="B"> B- التبعية للأحزاب</label><br>
+        
+        <label><input type="radio" name="q47" value="C"> C- القوة العسكرية</label><br>
+        
+        <label><input type="radio" name="q47" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(47, 'أ')">تحقق</button>
+        <p id="correct47" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong47" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س48:</b> ما هو السبب في إثبات العقيدة؟</p>
+    
+        <label><input type="radio" name="q48" value="A"> A- الاهتمام بالعلم الشرعي</label><br>
+        
+        <label><input type="radio" name="q48" value="B"> B- الابتعاد عن الأعداء</label><br>
+        
+        <label><input type="radio" name="q48" value="C"> C- الاتحاد مع العدو</label><br>
+        
+        <label><input type="radio" name="q48" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(48, 'أ')">تحقق</button>
+        <p id="correct48" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong48" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س49:</b> من سيتحقق من معرفة الدين بشكل صحيح؟</p>
+    
+        <label><input type="radio" name="q49" value="A"> A- المعلم الشرعي</label><br>
+        
+        <label><input type="radio" name="q49" value="B"> B- الإنسان صاحب العلم</label><br>
+        
+        <label><input type="radio" name="q49" value="C"> C- المرشد الديني</label><br>
+        
+        <label><input type="radio" name="q49" value="D"> D- خيار إضافي 4</label><br>
+        
+        <button onclick="checkAnswer(49, 'ب')">تحقق</button>
+        <p id="correct49" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong49" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س50:</b> المصطلح الذي أطلقه السلف على الذين جحدوا سنة النبي:</p>
+    
+        <label><input type="radio" name="q50" value="A"> A- الجبريين</label><br>
+        
+        <label><input type="radio" name="q50" value="B"> B- المعتزلة</label><br>
+        
+        <label><input type="radio" name="q50" value="C"> C- الخوارج</label><br>
+        
+        <label><input type="radio" name="q50" value="D"> D- المرجئة</label><br>
+        
+        <button onclick="checkAnswer(50, 'ج')">تحقق</button>
+        <p id="correct50" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong50" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س51:</b> ما السبب في ظهور الفرق المبتدعة في الأمة؟</p>
+    
+        <label><input type="radio" name="q51" value="A"> A- الاجتهاد الخاطئ</label><br>
+        
+        <label><input type="radio" name="q51" value="B"> B- التفسيرات الخاطئة</label><br>
+        
+        <label><input type="radio" name="q51" value="C"> C- إهمال العلم</label><br>
+        
+        <label><input type="radio" name="q51" value="D"> D- إضعاف الوحدة</label><br>
+        
+        <button onclick="checkAnswer(51, 'ب')">تحقق</button>
+        <p id="correct51" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong51" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س52:</b> هل الكفر في هذه الأمة يغفر الله؟</p>
+    
+        <label><input type="radio" name="q52" value="A"> A- نعم إذا تابوا</label><br>
+        
+        <label><input type="radio" name="q52" value="B"> B- لا لا يغفر</label><br>
+        
+        <label><input type="radio" name="q52" value="C"> C- في حالة الجحود</label><br>
+        
+        <label><input type="radio" name="q52" value="D"> D- إذا تم التوبة</label><br>
+        
+        <button onclick="checkAnswer(52, 'أ')">تحقق</button>
+        <p id="correct52" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong52" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س53:</b> من صفات الفرقة الناجية:</p>
+    
+        <label><input type="radio" name="q53" value="A"> A- إتباع سنة النبي</label><br>
+        
+        <label><input type="radio" name="q53" value="B"> B- إتباع الآراء الفقهية</label><br>
+        
+        <label><input type="radio" name="q53" value="C"> C- إتباع السياسة</label><br>
+        
+        <label><input type="radio" name="q53" value="D"> D- التوكل على الله</label><br>
+        
+        <button onclick="checkAnswer(53, 'أ')">تحقق</button>
+        <p id="correct53" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong53" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س54:</b> المخالفة الوحيدة التي تميز بها السلف عن الخلف:</p>
+    
+        <label><input type="radio" name="q54" value="A"> A- عدم إيمانهم بالقدر</label><br>
+        
+        <label><input type="radio" name="q54" value="B"> B- إيمانهم بتوحيد الألوهية</label><br>
+        
+        <label><input type="radio" name="q54" value="C"> C- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q54" value="D"> D- التفسير بالرأي</label><br>
+        
+        <button onclick="checkAnswer(54, 'ب')">تحقق</button>
+        <p id="correct54" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong54" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س55:</b> متى يتم تنقية الإيمان في حيات المسلم؟</p>
+    
+        <label><input type="radio" name="q55" value="A"> A- من يوم البداية</label><br>
+        
+        <label><input type="radio" name="q55" value="B"> B- من يوم القيامة</label><br>
+        
+        <label><input type="radio" name="q55" value="C"> C- من يوم الولادة</label><br>
+        
+        <label><input type="radio" name="q55" value="D"> D- من يوم الموت</label><br>
+        
+        <button onclick="checkAnswer(55, 'أ')">تحقق</button>
+        <p id="correct55" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong55" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س56:</b> من الأساليب في الدعوة:</p>
+    
+        <label><input type="radio" name="q56" value="A"> A- الحكمة والموعظة الحسنة</label><br>
+        
+        <label><input type="radio" name="q56" value="B"> B- القوة والعنف</label><br>
+        
+        <label><input type="radio" name="q56" value="C"> C- الإجبار على الدين</label><br>
+        
+        <label><input type="radio" name="q56" value="D"> D- الإخلاص في العمل</label><br>
+        
+        <button onclick="checkAnswer(56, 'أ')">تحقق</button>
+        <p id="correct56" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong56" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س57:</b> ما هو حكم الإيمان بالقدر؟</p>
+    
+        <label><input type="radio" name="q57" value="A"> A- شرط من شروط الإيمان</label><br>
+        
+        <label><input type="radio" name="q57" value="B"> B- مسألة خلافية</label><br>
+        
+        <label><input type="radio" name="q57" value="C"> C- ليس له علاقة بالدين</label><br>
+        
+        <label><input type="radio" name="q57" value="D"> D- يجب الإيمان به</label><br>
+        
+        <button onclick="checkAnswer(57, 'أ')">تحقق</button>
+        <p id="correct57" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong57" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س58:</b> ما يجب أن يعلمه المسلم عن العبودية:</p>
+    
+        <label><input type="radio" name="q58" value="A"> A- أنها تؤدي إلى الجنة</label><br>
+        
+        <label><input type="radio" name="q58" value="B"> B- أنها تساوي التفوق</label><br>
+        
+        <label><input type="radio" name="q58" value="C"> C- أنها لا تقتصر على الصلاة</label><br>
+        
+        <label><input type="radio" name="q58" value="D"> D- أنها سبب الراحة النفسية</label><br>
+        
+        <button onclick="checkAnswer(58, 'ج')">تحقق</button>
+        <p id="correct58" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong58" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س59:</b> نظام الوحدة في الإسلام:</p>
+    
+        <label><input type="radio" name="q59" value="A"> A- التكامل بين جميع المسلمين</label><br>
+        
+        <label><input type="radio" name="q59" value="B"> B- التعاون بين البلدان الإسلامية</label><br>
+        
+        <label><input type="radio" name="q59" value="C"> C- الوحدة بين الأديان السماوية</label><br>
+        
+        <label><input type="radio" name="q59" value="D"> D- الحرية لكل الأديان</label><br>
+        
+        <button onclick="checkAnswer(59, 'أ')">تحقق</button>
+        <p id="correct59" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong59" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س60:</b> الحكمة من الاعتقاد في الغيبيات:</p>
+    
+        <label><input type="radio" name="q60" value="A"> A- الاعتماد على الإيمان</label><br>
+        
+        <label><input type="radio" name="q60" value="B"> B- التحلي بالصبر في الاختبار</label><br>
+        
+        <label><input type="radio" name="q60" value="C"> C- الحفاظ على الإيمان بالعقيدة</label><br>
+        
+        <label><input type="radio" name="q60" value="D"> D- إظهار الحكمة</label><br>
+        
+        <button onclick="checkAnswer(60, 'ب')">تحقق</button>
+        <p id="correct60" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong60" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س61:</b> متى يقال للإنسان أنه كافر؟</p>
+    
+        <label><input type="radio" name="q61" value="A"> A- عندما يرفض فكرة التوحيد</label><br>
+        
+        <label><input type="radio" name="q61" value="B"> B- عندما يرفض إيمان الشهادتين</label><br>
+        
+        <label><input type="radio" name="q61" value="C"> C- عندما يرفض الإسلام</label><br>
+        
+        <label><input type="radio" name="q61" value="D"> D- عندما يرفض السنة النبوية</label><br>
+        
+        <button onclick="checkAnswer(61, 'ج')">تحقق</button>
+        <p id="correct61" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong61" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س62:</b> معنى الصلاة في الإسلام:</p>
+    
+        <label><input type="radio" name="q62" value="A"> A- تقرب إلى الله</label><br>
+        
+        <label><input type="radio" name="q62" value="B"> B- طاعة للمعلم</label><br>
+        
+        <label><input type="radio" name="q62" value="C"> C- عبادة مع الناس</label><br>
+        
+        <label><input type="radio" name="q62" value="D"> D- عبادة جماعية</label><br>
+        
+        <button onclick="checkAnswer(62, 'أ')">تحقق</button>
+        <p id="correct62" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong62" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س63:</b> أصل كلمة التوحيد:</p>
+    
+        <label><input type="radio" name="q63" value="A"> A- إفراد الله بالعبادة</label><br>
+        
+        <label><input type="radio" name="q63" value="B"> B- فعل الخير للآخرين</label><br>
+        
+        <label><input type="radio" name="q63" value="C"> C- إعطاء كل الحقوق للمحتاج</label><br>
+        
+        <label><input type="radio" name="q63" value="D"> D- إقرار لا إله إلا الله</label><br>
+        
+        <button onclick="checkAnswer(63, 'أ')">تحقق</button>
+        <p id="correct63" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong63" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س64:</b> ما هو موقف أهل السنة من الصحابة؟</p>
+    
+        <label><input type="radio" name="q64" value="A"> A- التقدير والاحترام</label><br>
+        
+        <label><input type="radio" name="q64" value="B"> B- التكفير</label><br>
+        
+        <label><input type="radio" name="q64" value="C"> C- الاختلاف</label><br>
+        
+        <label><input type="radio" name="q64" value="D"> D- التعظيم</label><br>
+        
+        <button onclick="checkAnswer(64, 'أ')">تحقق</button>
+        <p id="correct64" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong64" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س65:</b> ما هي عقيدة الفرقة المنهجية؟</p>
+    
+        <label><input type="radio" name="q65" value="A"> A- الدعوة لتحقيق العدل</label><br>
+        
+        <label><input type="radio" name="q65" value="B"> B- الإيمان بالله دون ملحدين</label><br>
+        
+        <label><input type="radio" name="q65" value="C"> C- النص على كلمة التوحيد</label><br>
+        
+        <label><input type="radio" name="q65" value="D"> D- إتباع سنة النبي</label><br>
+        
+        <button onclick="checkAnswer(65, 'ب')">تحقق</button>
+        <p id="correct65" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong65" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س66:</b> حكم محاكمة المخالفين في الدين:</p>
+    
+        <label><input type="radio" name="q66" value="A"> A- فرض في بعض الحالات</label><br>
+        
+        <label><input type="radio" name="q66" value="B"> B- من الأمور الغير واردة</label><br>
+        
+        <label><input type="radio" name="q66" value="C"> C- مكروه</label><br>
+        
+        <label><input type="radio" name="q66" value="D"> D- لا يجوز</label><br>
+        
+        <button onclick="checkAnswer(66, 'أ')">تحقق</button>
+        <p id="correct66" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong66" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س67:</b> من هو المقتنع بكلمة التوحيد؟</p>
+    
+        <label><input type="radio" name="q67" value="A"> A- الشخص الذي يؤمن بعقيدته فقط</label><br>
+        
+        <label><input type="radio" name="q67" value="B"> B- الشخص الذي يرفض العبادات الأخرى</label><br>
+        
+        <label><input type="radio" name="q67" value="C"> C- الشخص الذي يتبع سنة الرسول</label><br>
+        
+        <label><input type="radio" name="q67" value="D"> D- الشخص الذي يعترف بالعقيدة</label><br>
+        
+        <button onclick="checkAnswer(67, 'ج')">تحقق</button>
+        <p id="correct67" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong67" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س68:</b> أسباب ظهور البدع والاختلافات:</p>
+    
+        <label><input type="radio" name="q68" value="A"> A- اتباع الكتاب والسنة</label><br>
+        
+        <label><input type="radio" name="q68" value="B"> B- العوامل السياسية</label><br>
+        
+        <label><input type="radio" name="q68" value="C"> C- إغفال الشريعة الإسلامية</label><br>
+        
+        <label><input type="radio" name="q68" value="D"> D- الجهل بالعلم الشرعي</label><br>
+        
+        <button onclick="checkAnswer(68, 'ج')">تحقق</button>
+        <p id="correct68" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong68" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س69:</b> من عقيدة أهل السنة والجماعة:</p>
+    
+        <label><input type="radio" name="q69" value="A"> A- الاعتقاد بأصول الدين بلا خلاف</label><br>
+        
+        <label><input type="radio" name="q69" value="B"> B- الدعوة للفكر الحر</label><br>
+        
+        <label><input type="radio" name="q69" value="C"> C- الاعتراف بكل الفرق</label><br>
+        
+        <label><input type="radio" name="q69" value="D"> D- تفسير القرآن</label><br>
+        
+        <button onclick="checkAnswer(69, 'أ')">تحقق</button>
+        <p id="correct69" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong69" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س70:</b> ما سبب إيمان المسلم في العقيدة؟</p>
+    
+        <label><input type="radio" name="q70" value="A"> A- الصدق والإخلاص لله</label><br>
+        
+        <label><input type="radio" name="q70" value="B"> B- التبعية للأحزاب</label><br>
+        
+        <label><input type="radio" name="q70" value="C"> C- القوة العسكرية</label><br>
+        
+        <label><input type="radio" name="q70" value="D"> D- الإيمان بالله</label><br>
+        
+        <button onclick="checkAnswer(70, 'أ')">تحقق</button>
+        <p id="correct70" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong70" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س71:</b> ما هو السبب في إثبات العقيدة؟</p>
+    
+        <label><input type="radio" name="q71" value="A"> A- الاهتمام بالعلم الشرعي</label><br>
+        
+        <label><input type="radio" name="q71" value="B"> B- الابتعاد عن الأعداء</label><br>
+        
+        <label><input type="radio" name="q71" value="C"> C- الاتحاد مع العدو</label><br>
+        
+        <label><input type="radio" name="q71" value="D"> D- التجربة الذاتية</label><br>
+        
+        <button onclick="checkAnswer(71, 'أ')">تحقق</button>
+        <p id="correct71" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong71" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س72:</b> من سيتحقق من معرفة الدين بشكل صحيح؟</p>
+    
+        <label><input type="radio" name="q72" value="A"> A- المعلم الشرعي</label><br>
+        
+        <label><input type="radio" name="q72" value="B"> B- الإنسان صاحب العلم</label><br>
+        
+        <label><input type="radio" name="q72" value="C"> C- المرشد الديني</label><br>
+        
+        <label><input type="radio" name="q72" value="D"> D- الصحابي</label><br>
+        
+        <button onclick="checkAnswer(72, 'ب')">تحقق</button>
+        <p id="correct72" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong72" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س73:</b> أهمية تسريح العقيدة في النفوس:</p>
+    
+        <label><input type="radio" name="q73" value="A"> A- تركز المرحلة المكية عليها</label><br>
+        
+        <label><input type="radio" name="q73" value="B"> B- مسائل العقيدة لا تثبت بأحاديث الآحاد</label><br>
+        
+        <label><input type="radio" name="q73" value="C"> C- علم العقيدة لا يحتاج لثبات بأحاديث الآحاد</label><br>
+        
+        <label><input type="radio" name="q73" value="D"> D- الإيمان بالقدر</label><br>
+        
+        <button onclick="checkAnswer(73, 'أ')">تحقق</button>
+        <p id="correct73" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong73" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س74:</b> أي مما يلي ليس من كتب العقيدة؟</p>
+    
+        <label><input type="radio" name="q74" value="A"> A- الطهارة</label><br>
+        
+        <label><input type="radio" name="q74" value="B"> B- الروح</label><br>
+        
+        <label><input type="radio" name="q74" value="C"> C- الفقه الأكبر</label><br>
+        
+        <label><input type="radio" name="q74" value="D"> D- أصول الفقه</label><br>
+        
+        <button onclick="checkAnswer(74, 'د')">تحقق</button>
+        <p id="correct74" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong74" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س75:</b> أين ظهرت أول محاولة لتوحيد الله؟</p>
+    
+        <label><input type="radio" name="q75" value="A"> A- قوّم نوح</label><br>
+        
+        <label><input type="radio" name="q75" value="B"> B- قوم عاد</label><br>
+        
+        <label><input type="radio" name="q75" value="C"> C- قوم إبراهيم</label><br>
+        
+        <label><input type="radio" name="q75" value="D"> D- قوم موسى</label><br>
+        
+        <button onclick="checkAnswer(75, 'ب')">تحقق</button>
+        <p id="correct75" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong75" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س76:</b> عقيدة السلف في دخول الأعمال في مسمى الإيمان:</p>
+    
+        <label><input type="radio" name="q76" value="A"> A- تشمل جميع الأعمال الظاهرة والباطنة</label><br>
+        
+        <label><input type="radio" name="q76" value="B"> B- تشمل الأعمال الباطنة دون الأعمال الظاهرة</label><br>
+        
+        <label><input type="radio" name="q76" value="C"> C- تقتصر على الأعمال الظاهرة فقط</label><br>
+        
+        <label><input type="radio" name="q76" value="D"> D- أن الأعمال لا تدخل في الإيمان</label><br>
+        
+        <button onclick="checkAnswer(76, 'أ')">تحقق</button>
+        <p id="correct76" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong76" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س77:</b> من أركان عقيدة الإسلام الظاهرة:</p>
+    
+        <label><input type="radio" name="q77" value="A"> A- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q77" value="B"> B- الإيمان باليوم الآخر</label><br>
+        
+        <label><input type="radio" name="q77" value="C"> C- الحج</label><br>
+        
+        <label><input type="radio" name="q77" value="D"> D- الإيمان بالله</label><br>
+        
+        <button onclick="checkAnswer(77, 'ج')">تحقق</button>
+        <p id="correct77" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong77" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س78:</b> من أركان عقيدة التوحيد:</p>
+    
+        <label><input type="radio" name="q78" value="A"> A- التوحيد الروحية</label><br>
+        
+        <label><input type="radio" name="q78" value="B"> B- توحيد الربوبية</label><br>
+        
+        <label><input type="radio" name="q78" value="C"> C- توحيد الألوهية</label><br>
+        
+        <label><input type="radio" name="q78" value="D"> D- التوحيد بالعبادة</label><br>
+        
+        <button onclick="checkAnswer(78, 'ب')">تحقق</button>
+        <p id="correct78" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong78" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س79:</b> من هم أصحابه الذين بايعوا تحت الشجرة؟</p>
+    
+        <label><input type="radio" name="q79" value="A"> A- عبد الله بن عباس</label><br>
+        
+        <label><input type="radio" name="q79" value="B"> B- عبد الله بن عمر</label><br>
+        
+        <label><input type="radio" name="q79" value="C"> C- عبد الله بن أبي</label><br>
+        
+        <label><input type="radio" name="q79" value="D"> D- علي بن أبي طالب</label><br>
+        
+        <button onclick="checkAnswer(79, 'أ')">تحقق</button>
+        <p id="correct79" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong79" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س80:</b> من عقيدة الفرقة الناجية: أهل السنة والجماعة أن الإيمان:</p>
+    
+        <label><input type="radio" name="q80" value="A"> A- يزيد بالطاعة</label><br>
+        
+        <label><input type="radio" name="q80" value="B"> B- ينقص بالمعصية</label><br>
+        
+        <label><input type="radio" name="q80" value="C"> C- يزيد وينقص</label><br>
+        
+        <label><input type="radio" name="q80" value="D"> D- لا يزيد ولا ينقص</label><br>
+        
+        <button onclick="checkAnswer(80, 'ج')">تحقق</button>
+        <p id="correct80" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong80" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س81:</b> الكتاب الذي أنزل على داود هو:</p>
+    
+        <label><input type="radio" name="q81" value="A"> A- التوراة</label><br>
+        
+        <label><input type="radio" name="q81" value="B"> B- الإنجيل</label><br>
+        
+        <label><input type="radio" name="q81" value="C"> C- الزبور</label><br>
+        
+        <label><input type="radio" name="q81" value="D"> D- القرآن</label><br>
+        
+        <button onclick="checkAnswer(81, 'ج')">تحقق</button>
+        <p id="correct81" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong81" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س82:</b> أول ما يقضى الله فيه يوم القيامة وأول ما يحاسب عليه العبد:</p>
+    
+        <label><input type="radio" name="q82" value="A"> A- الصوم</label><br>
+        
+        <label><input type="radio" name="q82" value="B"> B- ال صلاة</label><br>
+        
+        <label><input type="radio" name="q82" value="C"> C- الزكاة</label><br>
+        
+        <label><input type="radio" name="q82" value="D"> D- الشهادة</label><br>
+        
+        <button onclick="checkAnswer(82, 'ب')">تحقق</button>
+        <p id="correct82" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong82" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س83:</b> مراحل القدر على الترتيب:</p>
+    
+        <label><input type="radio" name="q83" value="A"> A- العلم - الكتابة - المشيئة - الخلق</label><br>
+        
+        <label><input type="radio" name="q83" value="B"> B- العلم - المشيئة - الكتابة - الخلق</label><br>
+        
+        <label><input type="radio" name="q83" value="C"> C- العلم - الكتابة - الخلق - المشيئة</label><br>
+        
+        <label><input type="radio" name="q83" value="D"> D- العلم - الخلق - المشيئة - الكتابة</label><br>
+        
+        <button onclick="checkAnswer(83, 'ب')">تحقق</button>
+        <p id="correct83" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong83" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س84:</b> الملك الموكل بالنفخ في الصور هو:</p>
+    
+        <label><input type="radio" name="q84" value="A"> A- إسرافيل</label><br>
+        
+        <label><input type="radio" name="q84" value="B"> B- مالك</label><br>
+        
+        <label><input type="radio" name="q84" value="C"> C- رضوان</label><br>
+        
+        <label><input type="radio" name="q84" value="D"> D- جبرائيل</label><br>
+        
+        <button onclick="checkAnswer(84, 'أ')">تحقق</button>
+        <p id="correct84" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong84" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س85:</b> المصطلح الذي أطلقه السلف الصالح على المخالفين لمنهجهم في العقيدة:</p>
+    
+        <label><input type="radio" name="q85" value="A"> A- مبتدع</label><br>
+        
+        <label><input type="radio" name="q85" value="B"> B- كافر</label><br>
+        
+        <label><input type="radio" name="q85" value="C"> C- غالي</label><br>
+        
+        <label><input type="radio" name="q85" value="D"> D- فاسق</label><br>
+        
+        <button onclick="checkAnswer(85, 'ب')">تحقق</button>
+        <p id="correct85" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong85" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س86:</b> أحكام لغوية صحيحة لقول الله تعالى: (إن الله يغفر الذنوب جميعًا):</p>
+    
+        <label><input type="radio" name="q86" value="A"> A- الخطاب موجه لكل الناس</label><br>
+        
+        <label><input type="radio" name="q86" value="B"> B- الخطاب موجه للكافرين</label><br>
+        
+        <label><input type="radio" name="q86" value="C"> C- الخطاب موجه للمؤمنين</label><br>
+        
+        <label><input type="radio" name="q86" value="D"> D- الخطاب موجه للأنبياء</label><br>
+        
+        <button onclick="checkAnswer(86, 'أ')">تحقق</button>
+        <p id="correct86" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong86" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س87:</b> منهج السلف في النفي والإثبات في صفات الله:</p>
+    
+        <label><input type="radio" name="q87" value="A"> A- الإجمال في الإثبات والتفصيل في النفي</label><br>
+        
+        <label><input type="radio" name="q87" value="B"> B- التفصيل في الإثبات والتفصيل في النفي</label><br>
+        
+        <label><input type="radio" name="q87" value="C"> C- التفصيل في الإثبات والإجمال في النفي</label><br>
+        
+        <label><input type="radio" name="q87" value="D"> D- الإجمال في الإثبات والإجمال في النفي</label><br>
+        
+        <button onclick="checkAnswer(87, 'ج')">تحقق</button>
+        <p id="correct87" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong87" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س88:</b> الدعوة التي أرسل بها الأنبياء إلى الناس هي:</p>
+    
+        <label><input type="radio" name="q88" value="A"> A- العبادة والطاعة</label><br>
+        
+        <label><input type="radio" name="q88" value="B"> B- الإيمان والتوحيد</label><br>
+        
+        <label><input type="radio" name="q88" value="C"> C- العبادة والإيمان</label><br>
+        
+        <label><input type="radio" name="q88" value="D"> D- التوحيد والخلافة</label><br>
+        
+        <button onclick="checkAnswer(88, 'ب')">تحقق</button>
+        <p id="correct88" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong88" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س89:</b> حكم الاستواء بالدليل الشرعي:</p>
+    
+        <label><input type="radio" name="q89" value="A"> A- الاستواء على العرش</label><br>
+        
+        <label><input type="radio" name="q89" value="B"> B- الاستواء على الأرض</label><br>
+        
+        <label><input type="radio" name="q89" value="C"> C- الاستواء بالآخرة</label><br>
+        
+        <label><input type="radio" name="q89" value="D"> D- الاستواء في السماء</label><br>
+        
+        <button onclick="checkAnswer(89, 'أ')">تحقق</button>
+        <p id="correct89" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong89" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س90:</b> المعنى الصحيح لشهادة أن لا إله إلا الله:</p>
+    
+        <label><input type="radio" name="q90" value="A"> A- لا معبود بحق إلا الله</label><br>
+        
+        <label><input type="radio" name="q90" value="B"> B- لا معبود سواه</label><br>
+        
+        <label><input type="radio" name="q90" value="C"> C- لا إله إلا الله وحده</label><br>
+        
+        <label><input type="radio" name="q90" value="D"> D- لا إله غير الله</label><br>
+        
+        <button onclick="checkAnswer(90, 'أ')">تحقق</button>
+        <p id="correct90" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong90" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س91:</b> التفسير الذي يتوقف المفسر عنه في المعارف:</p>
+    
+        <label><input type="radio" name="q91" value="A"> A- التفسير بالرأي</label><br>
+        
+        <label><input type="radio" name="q91" value="B"> B- التفسير بالمأثور</label><br>
+        
+        <label><input type="radio" name="q91" value="C"> C- التفسير اللغوي</label><br>
+        
+        <label><input type="radio" name="q91" value="D"> D- التفسير العرفي</label><br>
+        
+        <button onclick="checkAnswer(91, 'ب')">تحقق</button>
+        <p id="correct91" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong91" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س92:</b> الطريق الذي سلكه الأنبياء في نقل الدعوة:</p>
+    
+        <label><input type="radio" name="q92" value="A"> A- الدعوة بالحكمة والموعظة الحسنة</label><br>
+        
+        <label><input type="radio" name="q92" value="B"> B- القوة والعنف</label><br>
+        
+        <label><input type="radio" name="q92" value="C"> C- الإجبار على الدين</label><br>
+        
+        <label><input type="radio" name="q92" value="D"> D- الدعوة بالمال</label><br>
+        
+        <button onclick="checkAnswer(92, 'أ')">تحقق</button>
+        <p id="correct92" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong92" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س93:</b> أي مما يسبق من شروط كلمة التوحيد؟</p>
+    
+        <label><input type="radio" name="q93" value="A"> A- الإيمان بالله</label><br>
+        
+        <label><input type="radio" name="q93" value="B"> B- الذكر</label><br>
+        
+        <label><input type="radio" name="q93" value="C"> C- الإقرار</label><br>
+        
+        <label><input type="radio" name="q93" value="D"> D- التوحيد</label><br>
+        
+        <button onclick="checkAnswer(93, 'أ')">تحقق</button>
+        <p id="correct93" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong93" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س94:</b> المصلح في الأمة الإسلامية وهو مصدر كلمة الإسلام:</p>
+    
+        <label><input type="radio" name="q94" value="A"> A- الصحابة</label><br>
+        
+        <label><input type="radio" name="q94" value="B"> B- الكتب السماوية</label><br>
+        
+        <label><input type="radio" name="q94" value="C"> C- الأنبياء</label><br>
+        
+        <label><input type="radio" name="q94" value="D"> D- الخلفاء</label><br>
+        
+        <button onclick="checkAnswer(94, 'أ')">تحقق</button>
+        <p id="correct94" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong94" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س95:</b> من أركان الإيمان الظاهرة:</p>
+    
+        <label><input type="radio" name="q95" value="A"> A- الإيمان بالله</label><br>
+        
+        <label><input type="radio" name="q95" value="B"> B- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q95" value="C"> C- الإيمان بالقضاء</label><br>
+        
+        <label><input type="radio" name="q95" value="D"> D- الإيمان باليوم الآخر</label><br>
+        
+        <button onclick="checkAnswer(95, 'ب')">تحقق</button>
+        <p id="correct95" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong95" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س96:</b> رؤية الله على الحقيقة في الآخرة:</p>
+    
+        <label><input type="radio" name="q96" value="A"> A- كفر</label><br>
+        
+        <label><input type="radio" name="q96" value="B"> B- زيادة في الجنة</label><br>
+        
+        <label><input type="radio" name="q96" value="C"> C- جزء من سعادة الجنة</label><br>
+        
+        <label><input type="radio" name="q96" value="D"> D- لا يمكن للإنسان رؤيته</label><br>
+        
+        <button onclick="checkAnswer(96, 'ج')">تحقق</button>
+        <p id="correct96" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong96" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س97:</b> المرجعية في أعمال الدين لأهل السنة والجماعة:</p>
+    
+        <label><input type="radio" name="q97" value="A"> A- الصحابة</label><br>
+        
+        <label><input type="radio" name="q97" value="B"> B- الطائفة المفوضة</label><br>
+        
+        <label><input type="radio" name="q97" value="C"> C- الفقراء</label><br>
+        
+        <label><input type="radio" name="q97" value="D"> D- الكتب السماوية</label><br>
+        
+        <button onclick="checkAnswer(97, 'ب')">تحقق</button>
+        <p id="correct97" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong97" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س98:</b> المفهوم الصحيح للقرآن الكريم:</p>
+    
+        <label><input type="radio" name="q98" value="A"> A- هو الكتاب الذي ينزل على الأنبياء</label><br>
+        
+        <label><input type="radio" name="q98" value="B"> B- هو كتاب موجه للناس</label><br>
+        
+        <label><input type="radio" name="q98" value="C"> C- هو كتاب لا يأتيه الباطل من بين يديه</label><br>
+        
+        <label><input type="radio" name="q98" value="D"> D- هو كلام الله المحفوظ</label><br>
+        
+        <button onclick="checkAnswer(98, 'ج')">تحقق</button>
+        <p id="correct98" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong98" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س99:</b> من يجب عليه دفع الزكاة؟</p>
+    
+        <label><input type="radio" name="q99" value="A"> A- كل مسلم بالغ عاقل</label><br>
+        
+        <label><input type="radio" name="q99" value="B"> B- الفقير والمحتاج</label><br>
+        
+        <label><input type="radio" name="q99" value="C"> C- الملك وحده</label><br>
+        
+        <label><input type="radio" name="q99" value="D"> D- كل مسلم قادر</label><br>
+        
+        <button onclick="checkAnswer(99, 'أ')">تحقق</button>
+        <p id="correct99" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong99" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س100:</b> أصل الإيمان في القرآن الكريم هو:</p>
+    
+        <label><input type="radio" name="q100" value="A"> A- الإيمان بالله ورسوله</label><br>
+        
+        <label><input type="radio" name="q100" value="B"> B- العمل الصالح</label><br>
+        
+        <label><input type="radio" name="q100" value="C"> C- إقامة الصلاة</label><br>
+        
+        <label><input type="radio" name="q100" value="D"> D- العدل والصدق</label><br>
+        
+        <button onclick="checkAnswer(100, 'أ')">تحقق</button>
+        <p id="correct100" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong100" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س101:</b> من الذين حقوا الإيمان بالله ورسوله؟</p>
+    
+        <label><input type="radio" name="q101" value="A"> A- المؤمنون الصادقون</label><br>
+        
+        <label><input type="radio" name="q101" value="B"> B- الذين يعبدون الأوثان</label><br>
+        
+        <label><input type="radio" name="q101" value="C"> C- أهل الكتاب</label><br>
+        
+        <label><input type="radio" name="q101" value="D"> D- الذين يكفرون بالآخرة</label><br>
+        
+        <button onclick="checkAnswer(101, 'أ')">تحقق</button>
+        <p id="correct101" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong101" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س102:</b> ما عقيدة أهل السنة والجماعة في الصحابة؟</p>
+    
+        <label><input type="radio" name="q102" value="A"> A- التقدير والاحترام</label><br>
+        
+        <label><input type="radio" name="q102" value="B"> B- التكفير</label><br>
+        
+        <label><input type="radio" name="q102" value="C"> C- الاختلاف</label><br>
+        
+        <label><input type="radio" name="q102" value="D"> D- التعظيم</label><br>
+        
+        <button onclick="checkAnswer(102, 'أ')">تحقق</button>
+        <p id="correct102" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong102" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س103:</b> ما حكم الدعاء على الظالم؟</p>
+    
+        <label><input type="radio" name="q103" value="A"> A- مستحب</label><br>
+        
+        <label><input type="radio" name="q103" value="B"> B- ممنوع</label><br>
+        
+        <label><input type="radio" name="q103" value="C"> C- واجبه</label><br>
+        
+        <label><input type="radio" name="q103" value="D"> D- لا بأس به</label><br>
+        
+        <button onclick="checkAnswer(103, 'أ')">تحقق</button>
+        <p id="correct103" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong103" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س104:</b> المرجعية في شؤون الدين هي:</p>
+    
+        <label><input type="radio" name="q104" value="A"> A- أهل العلم الشرعي</label><br>
+        
+        <label><input type="radio" name="q104" value="B"> B- المجتهدون في الفقه</label><br>
+        
+        <label><input type="radio" name="q104" value="C"> C- الصحابة والتابعين</label><br>
+        
+        <label><input type="radio" name="q104" value="D"> D- الكتاب والسنة</label><br>
+        
+        <button onclick="checkAnswer(104, 'د')">تحقق</button>
+        <p id="correct104" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong104" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س105:</b> أي من التالية لا يدخل في تعريف الإيمان؟</p>
+    
+        <label><input type="radio" name="q105" value="A"> A- الإيمان بالغيب</label><br>
+        
+        <label><input type="radio" name="q105" value="B"> B- الإيمان بالله والرسل</label><br>
+        
+        <label><input type="radio" name="q105" value="C"> C- العمل بالقلب والجوارح</label><br>
+        
+        <label><input type="radio" name="q105" value="D"> D- إثبات الأعمال المعاصية</label><br>
+        
+        <button onclick="checkAnswer(105, 'د')">تحقق</button>
+        <p id="correct105" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong105" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س106:</b> الذين قالوا: إن الله لا يقدر على الهداية ولا الضلالة هم:</p>
+    
+        <label><input type="radio" name="q106" value="A"> A- المعتزلة</label><br>
+        
+        <label><input type="radio" name="q106" value="B"> B- الجهمية</label><br>
+        
+        <label><input type="radio" name="q106" value="C"> C- المرجئة</label><br>
+        
+        <label><input type="radio" name="q106" value="D"> D- الشيعة</label><br>
+        
+        <button onclick="checkAnswer(106, 'ب')">تحقق</button>
+        <p id="correct106" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong106" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س107:</b> ما هو أصل عقيدة الإيمان؟</p>
+    
+        <label><input type="radio" name="q107" value="A"> A- الإيمان بالله</label><br>
+        
+        <label><input type="radio" name="q107" value="B"> B- العمل الصالح</label><br>
+        
+        <label><input type="radio" name="q107" value="C"> C- الزكاة</label><br>
+        
+        <label><input type="radio" name="q107" value="D"> D- الصلاة</label><br>
+        
+        <button onclick="checkAnswer(107, 'أ')">تحقق</button>
+        <p id="correct107" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong107" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س108:</b> من سمات الإيمان الصحيح:</p>
+    
+        <label><input type="radio" name="q108" value="A"> A- التسليم لأمر الله</label><br>
+        
+        <label><input type="radio" name="q108" value="B"> B- التردد في الإيمان</label><br>
+        
+        <label><input type="radio" name="q108" value="C"> C- الشك في الشريعة</label><br>
+        
+        <label><input type="radio" name="q108" value="D"> D- الاجتهاد الشخصي</label><br>
+        
+        <button onclick="checkAnswer(108, 'أ')">تحقق</button>
+        <p id="correct108" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong108" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س109:</b> ما معنى الكفر؟</p>
+    
+        <label><input type="radio" name="q109" value="A"> A- الإنكار والإخفاء</label><br>
+        
+        <label><input type="radio" name="q109" value="B"> B- الاعتراف بالأمور</label><br>
+        
+        <label><input type="radio" name="q109" value="C"> C- إقرار الحق</label><br>
+        
+        <label><input type="radio" name="q109" value="D"> D- الاعتراف بالآخرة</label><br>
+        
+        <button onclick="checkAnswer(109, 'أ')">تحقق</button>
+        <p id="correct109" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong109" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س110:</b> من أسباب زيادة الإيمان:</p>
+    
+        <label><input type="radio" name="q110" value="A"> A- العبادات</label><br>
+        
+        <label><input type="radio" name="q110" value="B"> B- المعاصي</label><br>
+        
+        <label><input type="radio" name="q110" value="C"> C- التكاسل عن الصلاة</label><br>
+        
+        <label><input type="radio" name="q110" value="D"> D- الغيبة والنميمة</label><br>
+        
+        <button onclick="checkAnswer(110, 'أ')">تحقق</button>
+        <p id="correct110" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong110" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س111:</b> ما هي مكانة السنة النبوية في الإسلام؟</p>
+    
+        <label><input type="radio" name="q111" value="A"> A- أساس للشرع بعد القرآن</label><br>
+        
+        <label><input type="radio" name="q111" value="B"> B- تعتبر واجبة فقط في بعض الأحكام</label><br>
+        
+        <label><input type="radio" name="q111" value="C"> C- توازي القرآن الكريم</label><br>
+        
+        <label><input type="radio" name="q111" value="D"> D- لا تعتبر جزء من الدين</label><br>
+        
+        <button onclick="checkAnswer(111, 'أ')">تحقق</button>
+        <p id="correct111" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong111" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س112:</b> أركان الإيمان بالله هي:</p>
+    
+        <label><input type="radio" name="q112" value="A"> A- التوحيد</label><br>
+        
+        <label><input type="radio" name="q112" value="B"> B- العدالة</label><br>
+        
+        <label><input type="radio" name="q112" value="C"> C- الصلاة</label><br>
+        
+        <label><input type="radio" name="q112" value="D"> D- التفسير</label><br>
+        
+        <button onclick="checkAnswer(112, 'أ')">تحقق</button>
+        <p id="correct112" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong112" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س113:</b> ما هو منهج أهل السنة والجماعة في صفات الله؟</p>
+    
+        <label><input type="radio" name="q113" value="A"> A- الإثبات والتفويض</label><br>
+        
+        <label><input type="radio" name="q113" value="B"> B- التنزيه</label><br>
+        
+        <label><input type="radio" name="q113" value="C"> C- التأويل</label><br>
+        
+        <label><input type="radio" name="q113" value="D"> D- التكفير</label><br>
+        
+        <button onclick="checkAnswer(113, 'أ')">تحقق</button>
+        <p id="correct113" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong113" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س114:</b> أي من التالية يعتبر من الشرك الأكبر؟</p>
+    
+        <label><input type="radio" name="q114" value="A"> A- عبادة الأصنام</label><br>
+        
+        <label><input type="radio" name="q114" value="B"> B- الحلف بغير الله</label><br>
+        
+        <label><input type="radio" name="q114" value="C"> C- التحاكم إلى غير الشريعة</label><br>
+        
+        <label><input type="radio" name="q114" value="D"> D- كل ما سبق</label><br>
+        
+        <button onclick="checkAnswer(114, 'د')">تحقق</button>
+        <p id="correct114" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong114" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س115:</b> ما الذي يجب على المسلم تعلمه أولًا؟</p>
+    
+        <label><input type="radio" name="q115" value="A"> A- العقيدة الصحيحة</label><br>
+        
+        <label><input type="radio" name="q115" value="B"> B- العلوم الشرعية</label><br>
+        
+        <label><input type="radio" name="q115" value="C"> C- الفقه</label><br>
+        
+        <label><input type="radio" name="q115" value="D"> D- الحديث</label><br>
+        
+        <button onclick="checkAnswer(115, 'أ')">تحقق</button>
+        <p id="correct115" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong115" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س116:</b> من شروط قبول الصلاة:</p>
+    
+        <label><input type="radio" name="q116" value="A"> A- الإخلاص لله</label><br>
+        
+        <label><input type="radio" name="q116" value="B"> B- الإيمان بالكتب السماوية</label><br>
+        
+        <label><input type="radio" name="q116" value="C"> C- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q116" value="D"> D- النية</label><br>
+        
+        <button onclick="checkAnswer(116, 'أ')">تحقق</button>
+        <p id="correct116" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong116" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س117:</b> ما هو تعريف السنة النبوية؟</p>
+    
+        <label><input type="radio" name="q117" value="A"> A- أقوال وأفعال النبي</label><br>
+        
+        <label><input type="radio" name="q117" value="B"> B- أحكام القرآن الكريم</label><br>
+        
+        <label><input type="radio" name="q117" value="C"> C- اجتهادات الصحابة</label><br>
+        
+        <label><input type="radio" name="q117" value="D"> D- التفسير الشفوي للكتاب</label><br>
+        
+        <button onclick="checkAnswer(117, 'أ')">تحقق</button>
+        <p id="correct117" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong117" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س118:</b> أي من الآتي ليس من أركان الإيمان؟</p>
+    
+        <label><input type="radio" name="q118" value="A"> A- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q118" value="B"> B- الإيمان بالرسل</label><br>
+        
+        <label><input type="radio" name="q118" value="C"> C- الإيمان بالقضاء والقدر</label><br>
+        
+        <label><input type="radio" name="q118" value="D"> D- الإيمان بليلة القدر</label><br>
+        
+        <button onclick="checkAnswer(118, 'د')">تحقق</button>
+        <p id="correct118" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong118" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س119:</b> كيفية التعامل مع الناس في الإسلام؟</p>
+    
+        <label><input type="radio" name="q119" value="A"> A- بالحسنى والمودة</label><br>
+        
+        <label><input type="radio" name="q119" value="B"> B- بالعنف والقوة</label><br>
+        
+        <label><input type="radio" name="q119" value="C"> C- بالحرب والعداء</label><br>
+        
+        <label><input type="radio" name="q119" value="D"> D- بالمكر والخداع</label><br>
+        
+        <button onclick="checkAnswer(119, 'أ')">تحقق</button>
+        <p id="correct119" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong119" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س120:</b> ما هو سبب الابتلاء في الدنيا؟</p>
+    
+        <label><input type="radio" name="q120" value="A"> A- اختبار الإيمان</label><br>
+        
+        <label><input type="radio" name="q120" value="B"> B- تنقية الأرواح</label><br>
+        
+        <label><input type="radio" name="q120" value="C"> C- عقوبة لترك الصلاة</label><br>
+        
+        <label><input type="radio" name="q120" value="D"> D- ابتلاء تكفير السيئات</label><br>
+        
+        <button onclick="checkAnswer(120, 'أ')">تحقق</button>
+        <p id="correct120" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong120" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س121:</b> ما معنى التوحيد؟</p>
+    
+        <label><input type="radio" name="q121" value="A"> A- إفراد الله في العبادة</label><br>
+        
+        <label><input type="radio" name="q121" value="B"> B- الإيمان بكل الكتب السماوية</label><br>
+        
+        <label><input type="radio" name="q121" value="C"> C- عبادة الأصنام</label><br>
+        
+        <label><input type="radio" name="q121" value="D"> D- إثبات الإيمان بالله</label><br>
+        
+        <button onclick="checkAnswer(121, 'أ')">تحقق</button>
+        <p id="correct121" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong121" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س122:</b> من أهم خصائص الدعوة الإسلامية:</p>
+    
+        <label><input type="radio" name="q122" value="A"> A- الوسطية</label><br>
+        
+        <label><input type="radio" name="q122" value="B"> B- العنف</label><br>
+        
+        <label><input type="radio" name="q122" value="C"> C- الإرهاب</label><br>
+        
+        <label><input type="radio" name="q122" value="D"> D- الاجتهاد الشخصي</label><br>
+        
+        <button onclick="checkAnswer(122, 'أ')">تحقق</button>
+        <p id="correct122" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong122" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س123:</b> ما هو مفهوم العقيدة؟</p>
+    
+        <label><input type="radio" name="q123" value="A"> A- الإيمان بأركان الإيمان الستة</label><br>
+        
+        <label><input type="radio" name="q123" value="B"> B- التسليم لله فقط</label><br>
+        
+        <label><input type="radio" name="q123" value="C"> C- الإيمان بالأنبياء والرسل فقط</label><br>
+        
+        <label><input type="radio" name="q123" value="D"> D- الإيمان بما يقال فقط</label><br>
+        
+        <button onclick="checkAnswer(123, 'أ')">تحقق</button>
+        <p id="correct123" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong123" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س124:</b> أي من هذه الكتب يتناول موضوعات العقيدة؟</p>
+    
+        <label><input type="radio" name="q124" value="A"> A- الزاد</label><br>
+        
+        <label><input type="radio" name="q124" value="B"> B- المغني</label><br>
+        
+        <label><input type="radio" name="q124" value="C"> C- الطبقات</label><br>
+        
+        <label><input type="radio" name="q124" value="D"> D- الاستذكار</label><br>
+        
+        <button onclick="checkAnswer(124, 'د')">تحقق</button>
+        <p id="correct124" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong124" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س125:</b> أركان الإسلام هي:</p>
+    
+        <label><input type="radio" name="q125" value="A"> A- الشهادتين، الصلاة، الزكاة، الحج، الصوم</label><br>
+        
+        <label><input type="radio" name="q125" value="B"> B- الشهادتين، الصلاة، الزكاة، الحج</label><br>
+        
+        <label><input type="radio" name="q125" value="C"> C- الصوم، الحج، الزكاة، الصلاة</label><br>
+        
+        <label><input type="radio" name="q125" value="D"> D- التوحيد، الصلاة، الزكاة</label><br>
+        
+        <button onclick="checkAnswer(125, 'أ')">تحقق</button>
+        <p id="correct125" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong125" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س126:</b> هل يُمكن أن يُسأل المسلم عن عقيدته؟</p>
+    
+        <label><input type="radio" name="q126" value="A"> A- نعم، يجب على المسلم الدفاع عن عقيدته</label><br>
+        
+        <label><input type="radio" name="q126" value="B"> B- لا، لأن العقيدة أمر خاص</label><br>
+        
+        <label><input type="radio" name="q126" value="C"> C- نعم ولكن في بعض الأحيان</label><br>
+        
+        <label><input type="radio" name="q126" value="D"> D- لا، العقيدة لا يجب أن تكون للنقاش</label><br>
+        
+        <button onclick="checkAnswer(126, 'أ')">تحقق</button>
+        <p id="correct126" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong126" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س127:</b> الأنبياء والرسل هم:</p>
+    
+        <label><input type="radio" name="q127" value="A"> A- مبعوثون برسالة من الله</label><br>
+        
+        <label><input type="radio" name="q127" value="B"> B- أولياء الله</label><br>
+        
+        <label><input type="radio" name="q127" value="C"> C- شخصيات تاريخية</label><br>
+        
+        <label><input type="radio" name="q127" value="D"> D- علماء في الشريعة</label><br>
+        
+        <button onclick="checkAnswer(127, 'أ')">تحقق</button>
+        <p id="correct127" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong127" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س128:</b> ما هو ركن الإيمان بالقضاء والقدر؟</p>
+    
+        <label><input type="radio" name="q128" value="A"> A- الإيمان بأن الله يعلم كل شيء</label><br>
+        
+        <label><input type="radio" name="q128" value="B"> B- الإيمان بأن الله قدر كل شيء</label><br>
+        
+        <label><input type="radio" name="q128" value="C"> C- الإيمان بأن الله لم يقدر شيئًا</label><br>
+        
+        <label><input type="radio" name="q128" value="D"> D- الإيمان بأن الله يراقب جميع المخلوقات</label><br>
+        
+        <button onclick="checkAnswer(128, 'ب')">تحقق</button>
+        <p id="correct128" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong128" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س129:</b> أي من الأفعال التالية يدخل في الكفر الأكبر؟</p>
+    
+        <label><input type="radio" name="q129" value="A"> A- الشرك بالله</label><br>
+        
+        <label><input type="radio" name="q129" value="B"> B- معصية كبيرة</label><br>
+        
+        <label><input type="radio" name="q129" value="C"> C- الذنب من غير تعمد</label><br>
+        
+        <label><input type="radio" name="q129" value="D"> D- الدعاء لغير الله</label><br>
+        
+        <button onclick="checkAnswer(129, 'أ')">تحقق</button>
+        <p id="correct129" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong129" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س130:</b> هل يجب على المسلم أن يتبع السنة النبوية؟</p>
+    
+        <label><input type="radio" name="q130" value="A"> A- نعم، السنة جزء من الدين</label><br>
+        
+        <label><input type="radio" name="q130" value="B"> B- لا، القرآن يكفي</label><br>
+        
+        <label><input type="radio" name="q130" value="C"> C- نعم ولكن ليس في كل الأمور</label><br>
+        
+        <label><input type="radio" name="q130" value="D"> D- لا، لأن السنة ليست محفوظة</label><br>
+        
+        <button onclick="checkAnswer(130, 'أ')">تحقق</button>
+        <p id="correct130" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong130" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س131:</b> في أي من هذه الكتب يتم الحديث عن حكم الله ورسوله؟</p>
+    
+        <label><input type="radio" name="q131" value="A"> A- القرآن الكريم</label><br>
+        
+        <label><input type="radio" name="q131" value="B"> B- صحيح البخاري</label><br>
+        
+        <label><input type="radio" name="q131" value="C"> C- الجامع الصغير</label><br>
+        
+        <label><input type="radio" name="q131" value="D"> D- كلاهما</label><br>
+        
+        <button onclick="checkAnswer(131, 'د')">تحقق</button>
+        <p id="correct131" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong131" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س132:</b> أي من هذه الأركان هي جزء من الإيمان؟</p>
+    
+        <label><input type="radio" name="q132" value="A"> A- الإيمان بالملائكة</label><br>
+        
+        <label><input type="radio" name="q132" value="B"> B- الإيمان بالله فقط</label><br>
+        
+        <label><input type="radio" name="q132" value="C"> C- الإيمان بالقضاء فقط</label><br>
+        
+        <label><input type="radio" name="q132" value="D"> D- الإيمان بالجهاد فقط</label><br>
+        
+        <button onclick="checkAnswer(132, 'أ')">تحقق</button>
+        <p id="correct132" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong132" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س133:</b> من هو الذي أرسل الله إليه العديد من الكتب السماوية؟</p>
+    
+        <label><input type="radio" name="q133" value="A"> A- موسى</label><br>
+        
+        <label><input type="radio" name="q133" value="B"> B- عيسى</label><br>
+        
+        <label><input type="radio" name="q133" value="C"> C- محمد</label><br>
+        
+        <label><input type="radio" name="q133" value="D"> D- آدم</label><br>
+        
+        <button onclick="checkAnswer(133, 'أ')">تحقق</button>
+        <p id="correct133" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong133" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س134:</b> ماذا يجب على المسلم فعله عند أداء الصلاة؟</p>
+    
+        <label><input type="radio" name="q134" value="A"> A- التوجه إلى القبلة</label><br>
+        
+        <label><input type="radio" name="q134" value="B"> B- الركوع والسجود</label><br>
+        
+        <label><input type="radio" name="q134" value="C"> C- قراءة الفاتحة</label><br>
+        
+        <label><input type="radio" name="q134" value="D"> D- جميع ما سبق</label><br>
+        
+        <button onclick="checkAnswer(134, 'د')">تحقق</button>
+        <p id="correct134" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong134" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س135:</b> كيف يجب أن يكون الإيمان؟</p>
+    
+        <label><input type="radio" name="q135" value="A"> A- إيمانًا بالقلب، واللسان، والعمل</label><br>
+        
+        <label><input type="radio" name="q135" value="B"> B- إيمانًا بالقلب فقط</label><br>
+        
+        <label><input type="radio" name="q135" value="C"> C- إيمانًا باللسان والعمل فقط</label><br>
+        
+        <label><input type="radio" name="q135" value="D"> D- إيمانًا في العمل والصلاة</label><br>
+        
+        <button onclick="checkAnswer(135, 'أ')">تحقق</button>
+        <p id="correct135" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong135" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س136:</b> من هم أقرب الناس في الإيمان؟</p>
+    
+        <label><input type="radio" name="q136" value="A"> A- الذين يحبون الله ورسوله</label><br>
+        
+        <label><input type="radio" name="q136" value="B"> B- الذين يجتهدون في العبادة</label><br>
+        
+        <label><input type="radio" name="q136" value="C"> C- الذين يتبعون الشهوات</label><br>
+        
+        <label><input type="radio" name="q136" value="D"> D- الذين يكثرون من الصلاة</label><br>
+        
+        <button onclick="checkAnswer(136, 'أ')">تحقق</button>
+        <p id="correct136" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong136" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س137:</b> من أشرف المخلوقات في نظر الإسلام؟</p>
+    
+        <label><input type="radio" name="q137" value="A"> A- الإنسان</label><br>
+        
+        <label><input type="radio" name="q137" value="B"> B- الملائكة</label><br>
+        
+        <label><input type="radio" name="q137" value="C"> C- الحيوانات</label><br>
+        
+        <label><input type="radio" name="q137" value="D"> D- النباتات</label><br>
+        
+        <button onclick="checkAnswer(137, 'أ')">تحقق</button>
+        <p id="correct137" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong137" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س138:</b> ما هو التوحيد؟</p>
+    
+        <label><input type="radio" name="q138" value="A"> A- إفراد الله بالعبادة</label><br>
+        
+        <label><input type="radio" name="q138" value="B"> B- التوكل على الله</label><br>
+        
+        <label><input type="radio" name="q138" value="C"> C- الإيمان بوجود الله</label><br>
+        
+        <label><input type="radio" name="q138" value="D"> D- التعظيم لله</label><br>
+        
+        <button onclick="checkAnswer(138, 'أ')">تحقق</button>
+        <p id="correct138" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong138" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س139:</b> ما هو مفهوم الشرك؟</p>
+    
+        <label><input type="radio" name="q139" value="A"> A- مخالفة التوحيد</label><br>
+        
+        <label><input type="radio" name="q139" value="B"> B- التوحيد بالله</label><br>
+        
+        <label><input type="radio" name="q139" value="C"> C- الإيمان بالله فقط</label><br>
+        
+        <label><input type="radio" name="q139" value="D"> D- إعطاء الخالق الصفات البشرية</label><br>
+        
+        <button onclick="checkAnswer(139, 'أ')">تحقق</button>
+        <p id="correct139" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong139" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س140:</b> أي من هذه هي الشروط الرئيسية للإيمان؟</p>
+    
+        <label><input type="radio" name="q140" value="A"> A- التسليم لله وحده</label><br>
+        
+        <label><input type="radio" name="q140" value="B"> B- الإيمان بالله ورسوله</label><br>
+        
+        <label><input type="radio" name="q140" value="C"> C- الإيمان بالأعمال الصالحة</label><br>
+        
+        <label><input type="radio" name="q140" value="D"> D- الاعتقاد بالملائكة</label><br>
+        
+        <button onclick="checkAnswer(140, 'ب')">تحقق</button>
+        <p id="correct140" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong140" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س141:</b> ما هي وظيفة الأنبياء؟</p>
+    
+        <label><input type="radio" name="q141" value="A"> A- تبليغ رسالة الله</label><br>
+        
+        <label><input type="radio" name="q141" value="B"> B- دعوة الناس إلى التوحيد</label><br>
+        
+        <label><input type="radio" name="q141" value="C"> C- التعليم والهداية</label><br>
+        
+        <label><input type="radio" name="q141" value="D"> D- جميع ما سبق</label><br>
+        
+        <button onclick="checkAnswer(141, 'د')">تحقق</button>
+        <p id="correct141" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong141" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س142:</b> كيف يتم توجيه المسلم في أفعاله؟</p>
+    
+        <label><input type="radio" name="q142" value="A"> A- بالإيمان والتقوى</label><br>
+        
+        <label><input type="radio" name="q142" value="B"> B- بالأعمال الصالحة</label><br>
+        
+        <label><input type="radio" name="q142" value="C"> C- بالشريعة الإسلامية</label><br>
+        
+        <label><input type="radio" name="q142" value="D"> D- بالعدل</label><br>
+        
+        <button onclick="checkAnswer(142, 'ج')">تحقق</button>
+        <p id="correct142" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong142" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س143:</b> ما هو الواجب على المسلمين تجاه القرآن؟</p>
+    
+        <label><input type="radio" name="q143" value="A"> A- قراءته وتدبره</label><br>
+        
+        <label><input type="radio" name="q143" value="B"> B- حفظه وتفسيره</label><br>
+        
+        <label><input type="radio" name="q143" value="C"> C- تطبيقه في حياتهم</label><br>
+        
+        <label><input type="radio" name="q143" value="D"> D- جميع ما سبق</label><br>
+        
+        <button onclick="checkAnswer(143, 'د')">تحقق</button>
+        <p id="correct143" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong143" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+    <div class="question">
+        <p><b>س144:</b> من هو الذي يجب أن يُصدق دائمًا؟</p>
+    
+        <label><input type="radio" name="q144" value="A"> A- الله ورسوله</label><br>
+        
+        <label><input type="radio" name="q144" value="B"> B- العلماء</label><br>
+        
+        <label><input type="radio" name="q144" value="C"> C- الشخصيات الدينية</label><br>
+        
+        <label><input type="radio" name="q144" value="D"> D- الأنبياء</label><br>
+        
+        <button onclick="checkAnswer(144, 'أ')">تحقق</button>
+        <p id="correct144" class="result correct">✅ إجابة صحيحة</p>
+        <p id="wrong144" class="result wrong">❌ إجابة خاطئة</p>
+    </div>
+    
+</body>
+</html>
